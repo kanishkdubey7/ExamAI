@@ -1,0 +1,87 @@
+﻿
+:root {
+    --bg: #0b1020;
+    --sidebar: #11182c;
+    --card: #151f35;
+    --surface: #18223b;
+    --text: #ffffff;
+    --text-secondary: #aeb9d2;
+    --muted: #9ba8c5;
+    --border: rgba(255,255,255,0.08);
+}
+
+html[data-theme="light"] {
+    --bg: #f3f5fb;
+    --sidebar: #ffffff;
+    --card: #ffffff;
+    --surface: #e9edfa;
+    --text: #172033;
+    --text-secondary: #475569;
+    --muted: #64748b;
+    --border: rgba(30,41,59,0.12);
+}
+
+/* Dashboard theme integration */
+
+body {
+    background: var(--bg);
+    color: var(--text);
+    transition: background 0.3s, color 0.3s;
+}
+
+.sidebar {
+    background: var(--sidebar);
+    border-color: var(--border);
+}
+
+.nav-link {
+    color: var(--text-secondary);
+}
+
+.main {
+    color: var(--text);
+}
+
+.profile,
+.stat-card,
+.subject-card,
+.empty-message {
+    background: var(--card);
+    color: var(--text);
+    border-color: var(--border);
+}
+
+    .stat-card p,
+    .subject-card p,
+    .empty-message {
+        color: var(--muted);
+    }
+
+    .topbar h1,
+    .section-title,
+    .subject-card h3,
+    .stat-card h3 {
+        color: var(--text);
+    }
+
+/* Theme toggle */
+
+.theme-toggle {
+    position: fixed;
+    top: 20px;
+    right: 25px;
+    z-index: 9999;
+    padding: 11px 17px;
+    border: 1px solid var(--border);
+    border-radius: 30px;
+    background: var(--card);
+    color: var(--text);
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.12);
+}
+
+    .theme-toggle:hover {
+        transform: translateY(-2px);
+    }
